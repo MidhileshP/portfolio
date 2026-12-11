@@ -183,7 +183,7 @@
           <p class="project-desc">A collaborative document editor built on BlockNote, with Yjs CRDTs synced through Y-Sweet so that simultaneous edits merge instead of colliding. It adds Groq-powered AI writing assistance, threaded comments with @mentions, and sharing with admin, editor and viewer roles, behind Firebase authentication and an Express API documented with OpenAPI.</p>
           <ul class="chips"><li>React.js</li><li>BlockNote</li><li>Yjs</li><li>Y-Sweet</li><li>Node.js</li><li>Express.js</li><li>Firebase</li><li>Groq</li></ul>
           <div class="project-links">
-            <a class="text-link" href="https://docspace-frontend.onrender.com/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://docspace-collab.vercel.app" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="https://github.com/MidhileshP/DocSpace" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -273,9 +273,29 @@
       <div class="more" data-reveal>
         <header class="more-head">
           <h3>More on GitHub</h3>
-          <p>Three more repositories, without the toys.</p>
+          <p>Five more builds, without the toys.</p>
         </header>
         <div class="more-grid">
+          <article class="repo" id="p-picsift">
+            <p class="project-kicker">On-device AI photo culler &amp; editor</p>
+            <h4>PicSift</h4>
+            <p class="project-desc">A private, Aftershoot-style photo culling, editing and organising app with both a local Mac FastAPI engine and a static web app where all AI runs in the browser. Uses CLIP ViT-B/32, OpenCV YuNet/SFace and MediaPipe Face Landmarker via ONNX Runtime to flag blur, closed eyes and duplicates, cluster people, auto-enhance with LUTs and smart crop, learn your editing style, and export with Lightroom sidecars.</p>
+            <ul class="chips"><li>React.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Python</li><li>FastAPI</li><li>ONNX Runtime</li><li>MediaPipe</li><li>OpenCV</li></ul>
+            <div class="project-links">
+              <a class="text-link" href="https://smart-photo-filter.vercel.app" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/MidhileshP/Photo-Filter" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="repo" id="p-prepatlas">
+            <p class="project-kicker">Interactive tech interview &amp; AI study hub</p>
+            <h4>PrepAtlas</h4>
+            <p class="project-desc">A client-side study hub for tech interviews, Python &amp; SQL, AI/ML and GenAI, plus AI Developer and Forward Deployed Engineer career paths. Pairs interactive algorithm visualisers and custom Markdown diagrams with in-browser Python (Pyodide Web Worker with NumPy/pandas) and SQLite (sql.js) auto-graded exercises, curated English/Hinglish videos, quizzes, Pomodoro streaks and localStorage backup export.</p>
+            <ul class="chips"><li>React.js</li><li>JavaScript</li><li>Vite</li><li>Pyodide</li><li>sql.js</li><li>Web Workers</li><li>WebAssembly</li></ul>
+            <div class="project-links">
+              <a class="text-link" href="https://upskill-prepare.vercel.app/#/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/MidhileshP/learn" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
           <article class="repo" id="p-micro">
             <p class="project-kicker">Event-driven backend</p>
             <h4>MicroServices</h4>
@@ -314,6 +334,8 @@
           <button type="button" data-filter="all" aria-pressed="true">Everything</button>
           <button type="button" data-filter="minfy" aria-pressed="false">Minfy Technologies</button>
           <button type="button" data-filter="docspace" aria-pressed="false">DocSpace</button>
+          <button type="button" data-filter="picsift" aria-pressed="false">PicSift</button>
+          <button type="button" data-filter="prepatlas" aria-pressed="false">PrepAtlas</button>
           <button type="button" data-filter="meme" aria-pressed="false">MemePool</button>
           <button type="button" data-filter="image" aria-pressed="false">CloudScape</button>
           <button type="button" data-filter="micro" aria-pressed="false">MicroServices</button>
@@ -326,9 +348,9 @@
           <section class="stack-group">
             <h3>Languages</h3>
             <ul>
-              <li><button type="button" class="skill" data-skill data-used="docspace meme micro">JavaScript</button></li>
-              <li><button type="button" class="skill" data-skill data-used="minfy">TypeScript</button></li>
-              <li><button type="button" class="skill" data-skill data-used="image drd bolt">Python</button></li>
+              <li><button type="button" class="skill" data-skill data-used="docspace prepatlas meme micro">JavaScript</button></li>
+              <li><button type="button" class="skill" data-skill data-used="minfy picsift">TypeScript</button></li>
+              <li><button type="button" class="skill" data-skill data-used="picsift prepatlas image drd bolt">Python</button></li>
               <li><button type="button" class="skill" data-skill data-used="minfy">C#</button></li>
             </ul>
           </section>
@@ -338,7 +360,7 @@
               <li><button type="button" class="skill" data-skill data-used="minfy docspace micro">Node.js</button></li>
               <li><button type="button" class="skill" data-skill data-used="minfy docspace meme micro">Express.js</button></li>
               <li><button type="button" class="skill" data-skill data-used="minfy">Fastify</button></li>
-              <li><button type="button" class="skill" data-skill data-used="minfy docspace meme micro">REST APIs</button></li>
+              <li><button type="button" class="skill" data-skill data-used="minfy docspace picsift meme micro">REST APIs</button></li>
               <li><button type="button" class="skill" data-skill data-used="minfy micro">Microservices</button></li>
               <li><button type="button" class="skill" data-skill data-used="minfy micro">RabbitMQ</button></li>
               <li><button type="button" class="skill" data-skill data-used="minfy">BullMQ</button></li>
@@ -348,8 +370,8 @@
           <section class="stack-group">
             <h3>Frontend</h3>
             <ul>
-              <li><button type="button" class="skill" data-skill data-used="minfy docspace meme">React.js</button></li>
-              <li><button type="button" class="skill" data-skill data-used="docspace meme">Tailwind CSS</button></li>
+              <li><button type="button" class="skill" data-skill data-used="minfy docspace picsift prepatlas meme">React.js</button></li>
+              <li><button type="button" class="skill" data-skill data-used="docspace picsift meme">Tailwind CSS</button></li>
               <li><button type="button" class="skill" data-skill>HTML</button></li>
               <li><button type="button" class="skill" data-skill>CSS</button></li>
             </ul>
@@ -384,10 +406,10 @@
           <section class="stack-group">
             <h3>Data &amp; ML</h3>
             <ul>
-              <li><button type="button" class="skill" data-skill data-used="image drd">NumPy</button></li>
-              <li><button type="button" class="skill" data-skill data-used="drd">Pandas</button></li>
+              <li><button type="button" class="skill" data-skill data-used="picsift prepatlas image drd">NumPy</button></li>
+              <li><button type="button" class="skill" data-skill data-used="prepatlas drd">Pandas</button></li>
               <li><button type="button" class="skill" data-skill data-used="drd">Matplotlib</button></li>
-              <li><button type="button" class="skill" data-skill data-used="image drd">OpenCV</button></li>
+              <li><button type="button" class="skill" data-skill data-used="picsift image drd">OpenCV</button></li>
               <li><button type="button" class="skill" data-skill data-used="image drd">Streamlit</button></li>
               <li><button type="button" class="skill" data-skill data-used="drd">TensorFlow</button></li>
             </ul>

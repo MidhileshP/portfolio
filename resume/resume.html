@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Midhilesh Polisetty - Resume</title>
+<style>
+  @page { size: A4; margin: 12mm 15mm 11mm; }
+  :root { --ink: #20242a; --muted: #5d6670; --accent: #1d4e5f; --rule: #cfd6da; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0; color: var(--ink);
+    font: 9.25pt/1.38 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  header { margin-bottom: 9px; }
+  h1 {
+    margin: 0; font: 600 25pt/1.1 "Iowan Old Style", Charter, Georgia, serif;
+    letter-spacing: .2px; color: var(--accent);
+  }
+  .role { margin: 2px 0 6px; font-size: 10.5pt; color: var(--muted); letter-spacing: .3px; }
+  .contact { font-size: 8.9pt; line-height: 1.5; }
+  .contact span + span::before { content: "·"; margin: 0 9px; color: var(--muted); }
+
+  .summary { margin: 0; padding-top: 8px; border-top: 1px solid var(--rule); }
+
+  h2 {
+    margin: 14px 0 6px; padding-bottom: 3px;
+    font: 700 8.3pt/1 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: 1.7px; text-transform: uppercase; color: var(--accent);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .entry { margin-bottom: 10px; break-inside: avoid; }
+  .entry:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .title { font-weight: 650; font-size: 9.9pt; }
+  .title .at { font-weight: 400; color: var(--muted); }
+  .when { color: var(--muted); font-size: 8.8pt; white-space: nowrap; }
+
+  ul { margin: 2px 0 0; padding-left: 14px; }
+  li { margin: 0 0 2px; padding-left: 1px; }
+  li::marker { color: var(--accent); }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; }
+  .two p { margin: 0; }
+  .small { font-size: 9.1pt; }
+  .skills { display: grid; grid-template-columns: 96px 1fr; gap: 2px 10px; font-size: 9.1pt; }
+  .skills b { font-weight: 650; color: var(--ink); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Midhilesh Polisetty</h1>
+  <p class="role">Full-stack developer</p>
+  <div class="contact">
+    <div><span>Hyderabad, India</span><span><a href="mailto:midhilpolisetty@gmail.com">midhilpolisetty@gmail.com</a></span><span><a href="tel:+917032420334">+91 70324 20334</a></span></div>
+    <div><span><a href="https://github.com/MidhileshP">github.com/MidhileshP</a></span><span><a href="https://linkedin.com/in/midhilesh-p-b6894a2a4">linkedin.com/in/midhilesh-p-b6894a2a4</a></span></div>
+  </div>
+</header>
+
+<p class="summary">Full-stack developer at Minfy Technologies since April 2025, building an enterprise satellite imagery ordering platform in Node.js, TypeScript and React on AWS. On the side I build browser-based tools, like a collaborative editor.</p>
+
+<h2>Experience</h2>
+
+<div class="entry">
+  <div class="row"><div class="title">Associate Software Developer (Full Stack) <span class="at">· Minfy Technologies</span></div><div class="when">Apr 2025 – Present · Hyderabad</div></div>
+  <ul>
+    <li>Build and maintain REST APIs across 7 Node.js microservices (Express, Fastify, TypeScript, MySQL, Prisma). The services talk over RabbitMQ, with dead-letter queues for messages that fail.</li>
+    <li>Integrated 10+ optical and SAR imagery providers for archive search, tasking orders, feasibility checks and delivery over STAC, SFTP and S3.</li>
+    <li>Built a STAC catalogue on PostgreSQL (pgSTAC) and streamed Cloud-Optimized GeoTIFFs through TiTiler, so customers can preview delivered imagery on a map.</li>
+    <li>Added KYC checks (Aadhaar, PAN, GSTIN) to onboarding with automatic approval, plus per-organisation seat and order limits.</li>
+    <li>Built React features for map streaming, order details and admin panels, and added single sign-on to the ArcGIS Pro add-in (C#/.NET).</li>
+    <li>Run BullMQ jobs on Redis, manage config in AWS SSM, and ship and support releases in production.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">Intern, IoT &amp; Python <span class="at">· Bolt IoT</span></div><div class="when">Jun – Aug 2024 · Remote</div></div>
+  <ul>
+    <li>Wrote Python for hardware control and device communication. Capstone: a temperature monitor that flags readings outside Z-score bounds and sends a buzzer, SMS and email alert.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+
+<div class="entry">
+  <div class="row"><div class="title">PicSift <span class="at">· on-device AI photo culling and editing</span></div><div class="when"><a href="https://smart-photo-filter.vercel.app">smart-photo-filter.vercel.app</a></div></div>
+  <ul>
+    <li>Flags blurry, dark, closed-eye and duplicate shots using CLIP, YuNet and MediaPipe models, then suggests a varied set for an album or carousel.</li>
+    <li>Runs as a Mac app (FastAPI) and as a static website where the models run in the browser through ONNX Runtime Web, so photos never leave the device. Includes auto-enhance, LUT looks and smart crop.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">PrepAtlas <span class="at">· interview and AI/ML study hub</span></div><div class="when"><a href="https://upskill-prepare.vercel.app/#/">upskill-prepare.vercel.app</a></div></div>
+  <ul>
+    <li>Study tracks for DSA, system design, Python, SQL and GenAI, with career paths for AI developers and forward deployed engineers.</li>
+    <li>Python (Pyodide in a Web Worker) and SQL (sql.js) run in the browser and exercises are checked against tests. Also has algorithm visualisers and quizzes.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">DocSpace <span class="at">· real-time collaborative editor</span></div><div class="when"><a href="https://docspace-collab.vercel.app">docspace-collab.vercel.app</a></div></div>
+  <ul>
+    <li>Yjs CRDTs synced through Y-Sweet, so two people typing at once get merged text instead of overwritten text.</li>
+    <li>Groq-powered writing help, threaded @mention comments, and admin, editor and viewer roles.</li>
+  </ul>
+</div>
+
+<div class="two">
+  <div>
+    <h2>Education</h2>
+    <p class="small"><b>GITAM University, Bengaluru</b><br>B.Tech, Computer Science and Engineering (IoT)<br><span style="color:var(--muted)">Sept 2021 – May 2025 · CGPA 9.23 / 10</span></p>
+  </div>
+  <div>
+    <h2>Certifications</h2>
+    <p class="small">AWS Certified Developer – Associate (DVA-C02)<br>Microsoft Azure Developer Associate (AZ-204)<br>Microsoft Fabric Data Engineer Associate (DP-700)</p>
+  </div>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <b>Languages</b><span>JavaScript, TypeScript, Python, C#, HTML, CSS</span>
+  <b>Web</b><span>Node.js, Express, Fastify, React, Tailwind CSS, REST APIs, RabbitMQ, BullMQ, Socket.IO</span>
+  <b>Data</b><span>MySQL, PostgreSQL, MongoDB, Redis, Prisma, Firebase</span>
+  <b>Geospatial</b><span>STAC, pgSTAC, TiTiler, Cloud-Optimized GeoTIFF</span>
+  <b>Cloud and tools</b><span>AWS (S3, EC2, SES, SSM), Docker, GitHub Actions, Git, Postman, Swagger/OpenAPI, Jest, PM2</span>
+  <b>ML and imaging</b><span>OpenCV, ONNX Runtime, TensorFlow, NumPy, Pandas, Streamlit</span>
+</div>
+
+</body>
+</html>

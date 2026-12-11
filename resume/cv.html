@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Midhilesh Polisetty - Curriculum Vitae</title>
+<style>
+  @page { size: A4; margin: 15mm 16mm 14mm; }
+  :root { --ink: #20242a; --muted: #5d6670; --accent: #1d4e5f; --rule: #cfd6da; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0; color: var(--ink);
+    font: 9.7pt/1.5 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; padding-bottom: 11px; border-bottom: 2px solid var(--accent); }
+  h1 {
+    margin: 0; font: 600 27pt/1.05 "Iowan Old Style", Charter, Georgia, serif;
+    color: var(--accent);
+  }
+  .role { margin: 4px 0 0; font-size: 10.8pt; color: var(--muted); letter-spacing: .3px; }
+  .contact { text-align: right; font-size: 8.9pt; line-height: 1.6; }
+
+  h2 {
+    margin: 19px 0 8px; padding-bottom: 3px;
+    font: 700 8.4pt/1 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: 1.8px; text-transform: uppercase; color: var(--accent);
+    border-bottom: 1px solid var(--rule); break-after: avoid;
+  }
+  p { margin: 0 0 6px; }
+
+  .entry { margin-bottom: 13px; }
+  .row, .sub { break-after: avoid; }
+  li { break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .title { font-weight: 650; font-size: 10.2pt; }
+  .title .at { font-weight: 400; color: var(--muted); }
+  .when { color: var(--muted); font-size: 8.9pt; white-space: nowrap; }
+  .sub { margin: 1px 0 4px; color: var(--muted); font-size: 8.9pt; }
+  .sub a, .links a { color: var(--accent); }
+  .links { font-size: 8.9pt; margin: 3px 0 0; }
+
+  ul { margin: 3px 0 0; padding-left: 15px; }
+  li { margin: 0 0 3px; padding-left: 1px; }
+  li::marker { color: var(--accent); }
+
+  .skills { display: grid; grid-template-columns: 112px 1fr; gap: 3px 12px; }
+  .skills b { font-weight: 650; }
+  .certs div { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 3px; }
+  .certs span:last-child { color: var(--muted); font-size: 8.9pt; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Midhilesh Polisetty</h1>
+    <p class="role">Full-stack developer · Curriculum vitae</p>
+  </div>
+  <div class="contact">
+    Hyderabad, India<br>
+    <a href="mailto:midhilpolisetty@gmail.com">midhilpolisetty@gmail.com</a><br>
+    <a href="tel:+917032420334">+91 70324 20334</a><br>
+    <a href="https://github.com/MidhileshP">github.com/MidhileshP</a><br>
+    <a href="https://linkedin.com/in/midhilesh-p-b6894a2a4">linkedin.com/in/midhilesh-p-b6894a2a4</a>
+  </div>
+</header>
+
+<h2>Profile</h2>
+<p>I'm a full-stack developer in Hyderabad. Since April 2025 I've worked at Minfy Technologies on an enterprise platform where customers search for, order and receive satellite imagery from ten or more providers. My part of it is mostly back end: Node.js and TypeScript services that pass work to each other through queues, plus the catalogue and map streaming that let customers see what they've bought. I also build React screens for it and added single sign-on to its ArcGIS Pro add-in.</p>
+<p>Outside work I build small, complete products and put them online: a collaborative editor, an on-device photo culling app, and a study site where code runs in the browser. I like projects where I have to understand how the pieces fit, then ship them somewhere real people can try them.</p>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><div class="title">GITAM University, Bengaluru</div><div class="when">Sept 2021 – May 2025</div></div>
+  <div class="sub">B.Tech in Computer Science and Engineering (IoT) · CGPA 9.23 / 10</div>
+</div>
+
+<h2>Professional experience</h2>
+
+<div class="entry">
+  <div class="row"><div class="title">Associate Software Developer (Full Stack) <span class="at">· Minfy Technologies</span></div><div class="when">Apr 2025 – Present · Hyderabad</div></div>
+  <div class="sub">Enterprise satellite imagery ordering platform</div>
+  <ul>
+    <li>Build and maintain REST APIs across 7 Node.js microservices (Express, Fastify, TypeScript, MySQL, Prisma). The services talk to each other over RabbitMQ, with dead-letter queues for messages that fail.</li>
+    <li>Integrated 10+ optical and SAR imagery provider APIs for archive search, tasking orders, feasibility checks and order delivery over STAC, SFTP and AWS S3.</li>
+    <li>Built a STAC imagery catalogue on PostgreSQL (pgSTAC) and Cloud-Optimized GeoTIFF streaming through TiTiler, so customers can preview delivered imagery on an interactive map.</li>
+    <li>Added a third-party KYC verification API (Aadhaar, PAN, GSTIN) to onboarding with automatic approval, and enforced per-organisation seat and order limits.</li>
+    <li>Built React features for map streaming, order details and admin panels, and added single sign-on to a companion ArcGIS Pro add-in (C#/.NET).</li>
+    <li>Run background jobs on BullMQ and Redis, manage configuration in AWS SSM, and ship releases through dev, staging and production, including ongoing production support.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">Intern, IoT and Python <span class="at">· Bolt IoT</span></div><div class="when">Jun – Aug 2024 · Remote</div></div>
+  <ul>
+    <li>Wrote Python programs for hardware control, device communication and real-time automation, using cloud services and third-party integrations.</li>
+    <li>Capstone: a temperature monitor that reads a sensor through the Bolt cloud, flags anomalies using Z-score bounds, and raises a buzzer, SMS and email alert.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+
+<div class="entry">
+  <div class="row"><div class="title">PicSift <span class="at">· on-device AI photo culling and editing</span></div><div class="when"><a href="https://smart-photo-filter.vercel.app">smart-photo-filter.vercel.app</a></div></div>
+  <div class="sub">React, TypeScript, Tailwind CSS, Python, FastAPI, ONNX Runtime, MediaPipe, OpenCV</div>
+  <ul>
+    <li>Sorts the shots from a trip or event: it flags blurry, too-dark, overexposed and closed-eye photos, plus screenshots and duplicates, stacks bursts and picks the best frame of each.</li>
+    <li>Uses CLIP ViT-B/32, OpenCV YuNet and SFace, and MediaPipe Face Landmarker through ONNX Runtime. It recognises scenes, groups photos by person, and suggests a varied set for an album or Instagram carousel.</li>
+    <li>Edits are stored as settings and applied on export, so originals are never touched. Includes auto-enhance, LUT looks (with import of your own .cube files), smart crop to 4:5, 1:1 and 9:16, learning from your manual edits, and Lightroom sidecar export.</li>
+    <li>Runs as a Mac app with a FastAPI engine and as a static website where every model runs in the browser, so photos are never uploaded.</li>
+  </ul>
+  <p class="links">Source: <a href="https://github.com/MidhileshP/Photo-Filter">github.com/MidhileshP/Photo-Filter</a></p>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">PrepAtlas <span class="at">· interview and AI/ML study hub</span></div><div class="when"><a href="https://upskill-prepare.vercel.app/#/">upskill-prepare.vercel.app</a></div></div>
+  <div class="sub">React, JavaScript, Vite, Pyodide, sql.js, Web Workers</div>
+  <ul>
+    <li>One study site for tech interviews (DSA, system design, OOP and LLD, CS fundamentals), Python and SQL, AI/ML and generative AI, plus career paths for AI developers and forward deployed engineers that reuse topics from the other tracks.</li>
+    <li>Python runs in the browser through Pyodide in a Web Worker, and SQL runs on SQLite through sql.js. Exercises are checked against tests, and the site's own checks confirm every solution passes and every starter fails.</li>
+    <li>Each topic has an explanation with diagrams, interactive visualisers, hand-checked videos in English and Hinglish, practice problems, a quiz and notes. Progress, streaks and notes stay in the browser, with an export for backup.</li>
+  </ul>
+  <p class="links">Source: <a href="https://github.com/MidhileshP/learn">github.com/MidhileshP/learn</a></p>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">DocSpace <span class="at">· real-time collaborative editor</span></div><div class="when"><a href="https://docspace-collab.vercel.app">docspace-collab.vercel.app</a></div></div>
+  <div class="sub">React, BlockNote, Yjs, Y-Sweet, Node.js, Express, Firebase, Groq</div>
+  <ul>
+    <li>A document editor on BlockNote where Yjs CRDTs, synced through Y-Sweet, merge simultaneous edits instead of overwriting them.</li>
+    <li>Groq-powered writing assistance, threaded comments with @mentions, and sharing with admin, editor and viewer roles, behind Firebase authentication and an Express API documented with OpenAPI.</li>
+  </ul>
+  <p class="links">Source: <a href="https://github.com/MidhileshP/DocSpace">github.com/MidhileshP/DocSpace</a></p>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">MemePool <span class="at">· meme-sharing platform</span></div></div>
+  <div class="sub">React, Express, Bun, MongoDB, ImageKit, Docker, GitHub Actions, AWS EC2</div>
+  <ul>
+    <li>Users sign up, upload a meme with a caption, like others' memes, and watch the top three on a leaderboard. JWT authentication with bcrypt-hashed passwords, Zod validation and ImageKit storage.</li>
+    <li>Both halves run in Docker and deploy to AWS EC2 through a GitHub Actions workflow, with nginx serving the front end and rate limiting by IP.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">MicroServices <span class="at">· event-driven backend</span></div></div>
+  <div class="sub">Node.js, Express, MongoDB, RabbitMQ, Redis, Socket.IO, Jest</div>
+  <ul>
+    <li>A user-management service (JWT access tokens with rotating refresh tokens, email-OTP and TOTP two-factor sign-in, invitations, role-based access) and a notifications service that consumes its events from RabbitMQ to send email and push Socket.IO updates through a Redis adapter. Both have Jest and Supertest suites.</li>
+  </ul>
+  <p class="links">Source: <a href="https://github.com/MidhileshP/MicroServices">github.com/MidhileshP/MicroServices</a></p>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">Diabetic Retinopathy Detection <span class="at">· medical image classifier</span></div></div>
+  <div class="sub">Python, TensorFlow, OpenCV, Streamlit</div>
+  <ul>
+    <li>An OpenCV pipeline (circular crop, Gaussian blur, CLAHE) feeds a MobileNetV2 transfer-learning model, with Grad-CAM heatmaps to show which regions drove each prediction.</li>
+    <li>Reaches 91.8% accuracy and 0.97 ROC-AUC on 293 held-out APTOS 2019 images, and runs as a Streamlit app.</li>
+  </ul>
+  <p class="links">Source: <a href="https://github.com/MidhileshP/Diabetic-Retinopathy--Detection">github.com/MidhileshP/Diabetic-Retinopathy--Detection</a></p>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">CloudScape <span class="at">· online image editor</span></div><div class="when"><a href="https://image-process.streamlit.app/">image-process.streamlit.app</a></div></div>
+  <div class="sub">Python, Streamlit, OpenCV, Pillow, NumPy</div>
+  <ul>
+    <li>Adjust tone, rotate and flip, apply cartoon, pencil-sketch and edge-detection styles, and download as PNG or JPEG. The image operations are plain functions with their own test suite.</li>
+  </ul>
+  <p class="links">Source: <a href="https://github.com/MidhileshP/image-processing">github.com/MidhileshP/image-processing</a></p>
+</div>
+
+<div class="entry">
+  <div class="row"><div class="title">Smart Reader <span class="at">· capstone project</span></div></div>
+  <div class="sub">Python, OpenCV, Tesseract OCR, gTTS, Raspberry Pi</div>
+  <ul>
+    <li>A Raspberry Pi reading aid: a camera captures printed text, Tesseract extracts the words and text-to-speech reads them aloud.</li>
+  </ul>
+  <p class="links">Source: <a href="https://github.com/MidhileshP/Capstone-Project">github.com/MidhileshP/Capstone-Project</a></p>
+</div>
+
+<h2>Certifications</h2>
+<div class="certs">
+  <div><span>AWS Certified Developer – Associate</span><span>DVA-C02</span></div>
+  <div><span>Microsoft Certified: Azure Developer Associate</span><span>AZ-204</span></div>
+  <div><span>Microsoft Certified: Fabric Data Engineer Associate</span><span>DP-700</span></div>
+</div>
+
+<h2>Technical skills</h2>
+<div class="skills">
+  <b>Languages</b><span>JavaScript, TypeScript, Python, C#, HTML, CSS</span>
+  <b>Backend</b><span>Node.js, Express, Fastify, REST APIs, microservices, RabbitMQ, BullMQ, Socket.IO</span>
+  <b>Frontend</b><span>React, Tailwind CSS</span>
+  <b>Databases</b><span>MySQL, PostgreSQL, MongoDB, Redis, Prisma ORM, Firebase</span>
+  <b>Geospatial</b><span>STAC, pgSTAC, TiTiler, Cloud-Optimized GeoTIFF</span>
+  <b>Cloud and tools</b><span>AWS (S3, EC2, SES, SSM), Docker, GitHub Actions, Git and GitHub, Postman, Swagger/OpenAPI, Jest, PM2</span>
+  <b>ML and imaging</b><span>OpenCV, ONNX Runtime, TensorFlow, MediaPipe, NumPy, Pandas, Matplotlib, Streamlit</span>
+</div>
+
+</body>
+</html>

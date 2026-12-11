@@ -18,6 +18,8 @@
   const SECTIONS = { top: 'top', work: 'work', projects: 'projects', stack: 'stack', credentials: 'credentials', contact: 'contact' };
   const LINKS = {
     docspace: () => { const a = $('#p-docspace .text-link'); return a && a.href; },
+    picsift: () => { const a = $('#p-picsift .text-link'); return a && a.href; },
+    prepatlas: () => { const a = $('#p-prepatlas .text-link'); return a && a.href; },
     image: () => { const a = $('#p-image .text-link'); return a && a.href; },
     github: () => href('github'),
     linkedin: () => href('linkedin'),
